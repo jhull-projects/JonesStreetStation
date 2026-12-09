@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jones Street Station</title>
+<meta name="claude:search" content="A static band website for the Americana and bluegrass group Jones Street Station, rebuilt from its original hosted site. Visitors browse a grid of six album covers, open each album page for liner notes and a Spotify link, watch the music video, and read press quotes and contact details. Clean white layout with tall condensed uppercase headings, like a record label's discography page.">
+<meta name="description" content="Jones Street Station: Brooklyn-born Americana, bluegrass and rock. Albums, press and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Nunito:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: faithful copy of the original Squarespace site, quiet and typographic.
+   IDEA: a record label discography page.
+   PICTURE: the six album covers in a grid.
+   COLOUR and TYPE: white ground, black ink, navy button #253551; League Gothic caps + Nunito (stand-in for Adobe's Omnes Pro).
+   LAYOUT: header, hero quote, 3-up cover grid, quote, video, footer; hash routes for About and each album. */
+:root{color-scheme:light;--bg:#fff;--ink:#000;--navy:#253551;--muted:#555;--line:#e6e6e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 "Nunito","Omnes Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"League Gothic","Alternate Gothic No3 D",Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:.01em;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid transparent}
+header.scrolled{border-bottom-color:var(--line)}
+.hd{display:flex;align-items:center;gap:20px;min-height:76px;flex-wrap:wrap;padding-block:10px}
+.brand{font-size:27px;text-decoration:none;margin-right:auto}
+nav.main{display:flex;gap:22px;flex-wrap:wrap}
+nav.main a{text-decoration:none;font-size:16px}
+nav.main a[aria-current=page]{text-decoration:underline;text-underline-offset:4px}
+.social{display:flex;gap:4px}
+.social a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%}
+.social a:hover,.social a:focus-visible{background:#f0f0f0}
+.social svg{width:17px;height:17px;fill:currentColor}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:12px 26px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover,.btn:focus-visible{background:#1a263b}
+a:focus-visible,button:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+@media(max-width:700px){.hd{gap:10px 16px}.brand{width:100%;text-align:center;margin:0}.hd{justify-content:center}}
+</style>
+<header id="top">
+  <div class="wrap hd">
+    <a class="brand disp" href="#">Jones Street Station</a>
+    <nav class="main" aria-label="Main">
+      <a href="#" data-nav="home">Music</a>
+      <a href="#about" data-nav="about">About/Contact</a>
+    </nav>
+    <div class="social" aria-label="Social links">
+      <a href="https://open.spotify.com/artist/4SUWiMfyy3omlXRUtN0hH0" target="_blank" rel="noopener" aria-label="Spotify"><svg viewBox="0 0 24 24"><path d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.2a.7.7 0 0 1-.9.2c-2.5-1.5-5.6-1.9-9.3-1a.7.7 0 1 1-.3-1.3c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9a.9.9 0 0 1-1.2.3c-2.8-1.7-7.2-2.2-10.5-1.2a.9.9 0 1 1-.5-1.7c3.8-1.1 8.6-.6 11.9 1.4.4.3.5.8.3 1.2zm.1-3c-3.4-2-9-2.2-12.2-1.2a1 1 0 1 1-.6-2c3.7-1.1 9.9-.9 13.8 1.4a1 1 0 0 1-1 1.8z"/></svg></a>
+      <a href="https://www.facebook.com/jonesststation" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+      <a href="http://twitter.com/jonesststation" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.9.1.5 1.6 2 2.8 3.8 2.9A8.2 8.2 0 0 1 2 18.4 11.6 11.6 0 0 0 8.3 20.2c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a>
+      <a href="https://soundcloud.com/jones-street-station" target="_blank" rel="noopener" aria-label="SoundCloud"><svg viewBox="0 0 24 24"><path d="M11 7.5c.6-.3 1.4-.5 2.2-.5a5 5 0 0 1 5 4.4 3 3 0 1 1 .8 5.9H11V7.5zM9.4 8.6h1v8.7h-1zM7.8 9.8h1v7.5h-1zM6.2 9.4h1v7.9h-1zM4.6 10.8h1v6.5h-1zM3 12.2h1v5h-1zM1.4 13.4h1v3.4h-1z"/></svg></a>
+      <a href="https://www.youtube.com/watch?v=72LOA6WqHh4" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-4.8.5-4.8s0-3.2-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg></a>
+    </div>
+    <a class="btn" href="https://open.spotify.com/artist/4SUWiMfyy3omlXRUtN0hH0" target="_blank" rel="noopener">Listen</a>
+  </div>
+</header>
+
+<style>
+main{min-height:60vh}
+.view{display:none}.view.on{display:block}
+.quote{padding:clamp(36px,5vw,70px) 0 clamp(20px,3vw,40px)}
+.quote h2{font-size:clamp(32px,4.6vw,50px)}
+.quote p{margin:.7em 0 0;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px) clamp(14px,2vw,28px);padding-bottom:clamp(30px,5vw,70px)}
+.card{text-decoration:none;display:block}
+.card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:opacity .25s}
+.card:hover img{opacity:.85}
+.card h3{font-size:clamp(20px,2.2vw,27px);text-align:center;margin-top:14px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+.long h2{font-size:clamp(26px,3.4vw,40px);max-width:30ch}
+.video{padding:clamp(30px,5vw,70px) 0;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.video h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:12px}
+.video p{margin:.15em 0;font-size:15px}
+@media(max-width:760px){.video{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="view" id="v-home" aria-label="Music">
+  <div class="wrap">
+    <div class="quote"><h2>“…charming, unusually graceful music”</h2><p>— New York Times</p></div>
+    <div class="grid" id="grid"></div>
+    <div class="quote long"><h2>“Listening is like running down a mountain on a switchback trail, the sound of surprise generating its own momentum. There’s a punk glee inside the bluegrass craft–and a punk vehemence inside the bluegrass smile.”</h2><p>— Greil Marcus, author of Mystery Train</p></div>
+    <div class="video">
+      <div class="player" data-kind="youtube" data-id="72LOA6WqHh4" data-title="The Understanding (music video)" data-cover="images/the-understanding.jpg"></div>
+      <div>
+        <h2>“The Understanding”</h2>
+        <p>Directed by Adam Reid</p>
+        <p>Starring Danny Pudi &amp; Monica West</p>
+        <p>A Bodega Studios Production</p>
+        <p>Director of Photography: Mark Rosenberg</p>
+        <p>Editor: George Carty</p>
+        <p>Stills by: Nell Reid</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);padding-block:clamp(36px,5vw,70px)}
+.about h1{font-size:clamp(36px,5vw,52px);margin-bottom:18px}
+.press p{margin:0 0 1.1em}
+.press strong{font-weight:700}
+.contact{position:sticky;top:100px}
+.contact h2{font-size:32px;margin:0 0 8px}
+.contact p{margin:0 0 1.4em}
+@media(max-width:760px){.about{grid-template-columns:1fr}.contact{position:static;order:-1;border-bottom:1px solid var(--line);padding-bottom:10px}}
+</style>
+<section class="view" id="v-about" aria-label="About and contact">
+  <div class="wrap about">
+    <div class="press">
+      <h1>About</h1>
+      <p>“Listening to The Jones Street Boys is like running down a mountain on a switchback trail, the sound of surprise generating its own momentum.&nbsp; There's a punk glee inside the bluegrass craft--and a punk vehemence inside the bluegrass smile”</p>
+      <p><strong>~Greil Marcus, author of <em>Mystery Train</em> and <em>Lipstick Traces</em></strong></p>
+      <p>"Charming, unusually graceful."<br><strong>~<em>New York Times</em></strong></p>
+      <p>"The band's ingratiating 2007 release, Overcome, applies the warmth of traditional music to tales of young, urban life in the modern age, coming across like 1995 Wilco with the sensibility of 2007 Wilco."<br><strong>~<em>The Onion</em> AV Club</strong></p>
+      <p>"The happy-go-lucky vibe of The Jones Street Boys will have you tapping your feet and snapping your fingers in no time."<br><strong>~Rhapsody</strong> (Daily Download)</p>
+      <p>“The Jones Street Boys are Midwest-born, Brooklyn-dwelling bluegrass aficionados, who infuse their debut album with a DIY spirit.”<br><strong>~eMusic</strong></p>
+      <p>“Uncompromising… A unique ease… [Their] melodies stick with you.”<br>~<strong><em>Nashville Scene</em></strong> (Critic’s Pick)</p>
+      <p>"Bluegrass traditionalists who approach the music with a defined punk fervor."<br><strong>~<em>Chicago Daily Herald</em></strong> (Critic’s Pick)</p>
+      <p>"No doubt: these guys can all play and sing - and their lifting mix of country and pop makes them the perfect Deli band for the month of December."<br><strong>~<em>The Deli</em></strong></p>
+      <p>“For a band of Brooklynites, the Jones Street Boys kick up a pretty good hillbilly stomp… catchy originals with virtuosic mandolin jams and honky-tonk piano fillers, and top them with off-kilter, good-time harmonies.”<br><strong>~<em>Time Out New York</em></strong></p>
+      <p>“The Brooklyn quintet fill their songs with blissful harmonies and an enchanting blend of acoustic guitar, piano and the occasional harmonica and mandolin…. I was hooked.”<br><strong>~Twangville</strong></p>
+      <p>"When you think of Brooklyn, the first thing to come to mind probably isn’t bluegrass-infused americana - but maybe it should be….The Jones Street Boys meld elements of folk, country, and bluegrass with pavement-pounding urban flare to yield a sound that is distinctly American."<br><strong>~Mixtapes/Heartbreaks</strong></p>
+      <p>"I can’t resist a song that starts out with mandolin, then adds harmonica, then stand up bass, and then a chorus of ‘Last cigarette, last beer, last call, last year. Last time I swore I was over you’."<br><strong>~Songs:Illinois</strong></p>
+      <p>"A sweet harmonica worthy of Springsteen, a barrel-house piano, and the ragged, heartfelt delivery of Wilco or The Band… it's lo-fi alt-country bluegrass music with a hint of midnight trainsongs and fireside song circles, a dollop of happy roots rock, and the pure infectious joy of making plumb great music…. So damn infectious, I haven't listened to anything else in days."<br><strong>~Cover Lay Down</strong></p>
+      <p>"A force of nature. [They] own harmony…That's an essence rare these days."<br><strong>~Tom Crawford, Station Manager, WMSE Milwaukee</strong></p>
+      <p>"Their bluegrass/rock/pop features pitch-perfect harmonies, mandolin picking, harmonica blowing, and expertly crafted Americana-inspired tracks."<br><strong>~The Weight</strong></p>
+      <p>"The strong songwriting and melodic complexity, combined with a drummer with a rock background, give this group a distinctive sound belonging more to the amorphous category of singer/songwriter. I would not be surprised to find fans of Iron and Wine, Mountain Goats, or even Bright Eyes tapping their feet to the music."<br><strong>~Fleabomb</strong></p>
+      <p>"The Jones Street Boys will be a new found treat for any fan of the modern Americana movement and fit beside any of that genres best…. The Jones Street Boys could be your new favorite."<br><strong>~The Fire Note</strong></p>
+      <p>"I challenge you to listen to [this] heartland rock without tapping your foot, nodding along to the stand-up bass and harmonizing right alongside the dual vocals of Erker and Hull."<br><strong>~Gapers Block/Transmission</strong></p>
+      <p>"Uno de esos Debuts que se abren paso por si mismos, por la sinceridad y frescura de su propuesta...., por tener una verdadera calidad. Han sido una de las grandes sorpresas dentro del movimiento de lo que se ha dado en llamar "Americana", con unas canciones que, basadas en el Bluegrass clásico nunca dejan de sonarnos como algo moderno y actual..., algo inevitable por la juventud de esta banda."</p>
+      <p>Translation: “One of those debuts that breaks through on its own, because of its sincerity, its freshness, its real quality. They're one of the big surprises within the movement that's been called 'Americana', with songs that, though based in classic Bluegrass, give us something modern and current...an inevitability of the band's youthfulness.”<br><strong>~Hazmegritar!!!!</strong></p>
+    </div>
+    <aside class="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:jonesstreetstation@gmail.com">jonesstreetstation@gmail.com</a></p>
+      <h2>Follow</h2>
+      <p><a href="https://www.facebook.com/JonesStStation/" target="_blank" rel="noopener">Facebook</a><br><a href="https://twitter.com/jonesststation" target="_blank" rel="noopener">Twitter</a></p>
+    </aside>
+  </div>
+</section>
+
+<style>
+.album{padding-block:clamp(36px,5vw,70px)}
+.album-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,60px);align-items:start}
+.album h1{font-size:clamp(36px,5vw,52px);margin-bottom:16px}
+.album .cover{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.notes p{margin:0 0 1em}
+.pager{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:clamp(30px,5vw,60px);padding-top:22px}
+.pager a{text-decoration:none;display:flex;flex-direction:column}
+.pager a.next{text-align:right;margin-left:auto}
+.pager small{font-size:13px;color:var(--muted)}
+.pager span{font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;font-size:26px;line-height:1.1}
+@media(max-width:760px){.album-grid{grid-template-columns:1fr}}
+.player{margin-top:24px;background:#111;color:#fff;aspect-ratio:16/9;position:relative;display:grid;place-items:center;overflow:hidden}
+.player.sp{aspect-ratio:auto;min-height:120px;background:#121212}
+.player img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.player .ctl{position:relative;display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:18px;text-align:center}
+.player .ctl b{width:100%;font-weight:700}
+.player button,.player a.go{min-height:44px;padding:10px 20px;border:1px solid #fff;background:transparent;color:#fff;font:700 14px "Nunito",sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.player button{background:#fff;color:#111}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player.sp iframe{position:static;height:352px}
+</style>
+<section class="view" id="v-album" aria-label="Album">
+  <div class="wrap album" id="album"></div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:34px 0 46px;margin-top:20px}
+.ft{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.ft nav{display:flex;gap:22px}
+.ft nav a{text-decoration:none;font-family:"League Gothic",Impact,sans-serif;text-transform:uppercase;font-size:22px}
+.ft small{color:var(--muted);font-size:13px}
+</style>
+<footer>
+  <div class="wrap ft">
+    <nav aria-label="Footer"><a href="#">Music</a><a href="#about">About/Contact</a></nav>
+    <small>© Jones Street Station</small>
+  </div>
+</footer>
+
+<script>
+{
+const SP='https://open.spotify.com/album/';
+const albums=[
+ {slug:'wolf-at-the-door',title:'Wolf at the Door',sp:'4AB1FrtiNSJUFFgRkQoXaA',notes:`<p>Recorded (mostly) live at Hyperballad Studios in Brooklyn, NY by Jonathan Benedict and assisted by Liam Dempsey. Mixed by Bil VornDick in Nashville, TN. Mastered by Seth Foster at Sterling Sound in NYC.</p><p>This was a special project for Jones Street Station as we added a number of our favorite bluegrass musicians to our collective from the NY scene who we have played with for years at Mona's, Sunny's, and the Baggot Inn. This album is a collection of our favorite bluegrass standards.</p><p>These musicians are an amazing crew, and in addition to Danny Erker and Jonathan Hull from Jones Street Station, here are the additional musicians who helped bring this album to life:</p><p>Rick Snell - Guitar<br>Jared Engel - Bass<br>Ellery Marshall - Banjo<br>Doug Goldstein - Banjo<br>Nick Reeb - Fiddle<br>Sam Barnes - Fiddle<br>Todd Livingston - Dobro<br>Maddy Wyatt - Vocals<br>Danny Erker - Mandolin/Vocals<br>Jonathan Hull - Harmonica/Vocals</p>`},
+ {slug:'perennials-volume-one',title:'Perennials: Volume One',h:'Perennials',sp:'00YdNMtEJl4FHxzz8kFFvu',notes:'PER'},
+ {slug:'the-understanding',title:'The Understanding',sp:'2LgnvxjMjSSZURol95RTjO',notes:`<p>"The Understanding," features the trumpet playing of CJ Camerieri (Bon Iver and The National) and to celebrate the EP's release, we teamed up with their good friend Danny Pudi (Abed on NBC's Community) to make a video that captures the group's love for New York City, good friends, creativity, and adequate bourbon. <a href="http://www.youtube.com/watch?v=72LOA6WqHh4" target="_blank" rel="noopener">http://www.youtube.com/watch?v=72LOA6WqHh4</a></p>`},
+ {slug:'in-verses',title:'In Verses',sp:'06O69WoSFc5bG1Yb9Y7Ixl',notes:`<p>Our second album, recorded by Dan Wise at his studio in East Strasbourg, PA.</p><p>"Of all the bands Brooklyn has produced in recent years, rarely has the borough birthed an Americana-rock love child like Jones Street Station. But this isn't just Appalachia-on-the-Hudson—the band is just as fond of rockstar timbres and synths as it is mandolin, banjo licks and harmonica. We're not the first to liken them to a little band called Wilco, and we'd humbly submit the folk/pop stylings of The Avett Brothers and the jamboree ethos of Akron/Family for comparison as well."<br>- Paste Magazine</p>`},
+ {slug:'perennials-volume-two',title:'Perennials: Volume Two',sp:'231XyLYrj5FWB2EAHhnoJN',notes:'PER'},
+ {slug:'overcome',title:'Overcome',sp:'6CBjrPSOtGswAvxVzZx75U',notes:`<p>Bluegrass, blues, and good old fashioned rock and roll... Jones Street Station are steeped in American music. Their role models are as various as their moods. From the pop-punk infectiousness of “Last Time,” to the country-tinged promise of “One Last Love Song,” featuring a surprising guest lead vocal by Jon Langford, Jones Street Station give every listener something with which to identify.</p><p>Veterans of New York City’s music scene, JSS bring it home on OVERCOME, their debut album. Twelve tracks showcase the band’s signature sound: tight compositions played with a loose, live feel. Master storytellers, they sing and play with a rare ease and confidence that allows the words and notes room to breathe. Indeed, allows these elements to be the story, as well as tell it.</p><p>And in the end, it all comes down to the story. Four of the Boys are songwriters, and nine of OVERCOME’S tracks are original compositions. Love and loss manifest themselves in a multitude of forms on the album, from a captain and his ship in “Julia Belle” to the hesitant connections—to a friend or a bottle—in “Hello Lonesome” and “Oh Night.” The title track, “Overcome,” articulates the foundation of all their work: the dichotomy of misfortune. To be overcome—capsized by time and emotion—creates the opportunity to overcome, rising above. In the tradition of timeless songwriting, OVERCOME relates inevitable struggle, and it is the breath of hope that finally radiates from each song.</p><p>Three courageous covers round out the album and pay homage to heroes: Bill Monroe, John Hartford, and The Band. “Walls of Time,” “Tall Buildings,” and “Twilight” shine with their reworking of traditional arrangements. In particular, they have made “Walls of Time” their own. This bluegrass jam standard is here transformed into a love song as rich and alive as the soil in which the whistling pines grow. Co-author Peter Rowan has even given it his expert stamp of approval. And “Tall Buildings” has become the Boys’ signature sign-off, the haunting harmony in their partially a cappella presentation never fails to ground their audience to the present, as colored by the bittersweet past and future.</p>`}
+];
+const PER=`<p><strong>What</strong><br>1 Band. 1 Year. 52 Songs. 12 Charities. It’s pretty simple really, we’re going to release a song a week for the next year for free on our site. If you feel compelled to support the project beyond listening/enjoying/sharing, we’ve partnered up with 12 amazing causes we believe in (they’re featured on our&nbsp;<a href="http://www.jonesstreetstation.net/page/donate" target="_blank" rel="noopener">DONATE</a>&nbsp;page.) Think of it as our version of a marathon.</p><p><strong>How</strong><br>Ok, let’s get nerdy. First off, not all of us are living in Brooklyn anymore. The band is more of a collective now, with studios across the country from Boston to Chicago to Brooklyn to LA and beyond. Fortunately for us, we’re huge nerds and collaborative software has evolved to a point where a project like this possible. It's really hard to imagine how we would coordinate composition, arrangement, tracking, editing, and mixing between 4+ studios without Dropbox, Evernote, Google Hangouts, and Logic (so thank you to the engineers who worked on these services. We love you - a lot.)</p>`;
+const img=a=>`images/${a.slug}.jpg`;
+
+document.getElementById('grid').innerHTML=albums.map(a=>`<a class="card" href="#${a.slug}"><img src="${img(a)}" alt="${a.title} album cover" loading="lazy" width="600" height="600"><h3>${a.title}</h3></a>`).join('');
+
+/* Click-to-load players: the embed only loads on request, and the plain link always works. */
+function player(el){
+  const k=el.dataset.kind,id=el.dataset.id,t=el.dataset.title;
+  const url=k==='youtube'?`https://www.youtube.com/watch?v=${id}`:SP+id;
+  const src=k==='youtube'?`https://www.youtube.com/embed/${id}?autoplay=1`:`https://open.spotify.com/embed/album/${id}`;
+  el.classList.toggle('sp',k==='spotify');
+  el.innerHTML=(el.dataset.cover?`<img class="bg" src="${el.dataset.cover}" alt="">`:'')+
+    `<div class="ctl"><b>${t}</b><button type="button">${k==='youtube'?'Play video here':'Load Spotify player'}</button><a class="go" href="${url}" target="_blank" rel="noopener">Open on ${k==='youtube'?'YouTube':'Spotify'} ↗</a></div>`;
+  el.querySelector('button').addEventListener('click',()=>{
+    el.innerHTML=`<iframe src="${src}" title="${t}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+  });
+}
+
+function showAlbum(i){
+  const a=albums[i],prev=albums[i-1],next=albums[i+1];
+  const box=document.getElementById('album');
+  box.innerHTML=`<div class="album-grid"><img class="cover" src="${img(a)}" alt="${a.title} album cover" width="600" height="600"><div><h1>${a.h||a.title}</h1><div class="notes">${a.notes==='PER'?PER:a.notes}</div><div class="player" data-kind="spotify" data-id="${a.sp}" data-title="Listen to ${a.title}"></div></div></div>
+  <nav class="pager" aria-label="Albums">${prev?`<a href="#${prev.slug}"><small>Previous</small><span>${prev.title}</span></a>`:''}${next?`<a class="next" href="#${next.slug}"><small>Next</small><span>${next.title}</span></a>`:''}</nav>`;
+  player(box.querySelector('.player'));
+  document.title=a.title+' — Jones Street Station';
+}
+
+function route(){
+  const h=location.hash.slice(1);
+  const i=albums.findIndex(a=>a.slug===h);
+  const v=h==='about'?'about':i>-1?'album':'home';
+  for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id==='v-'+v);
+  for(const n of document.querySelectorAll('[data-nav]')){if(n.dataset.nav===(v==='about'?'about':'home'))n.setAttribute('aria-current','page');else n.removeAttribute('aria-current');}
+  if(v==='album')showAlbum(i);
+  else document.title=v==='about'?'About/Contact — Jones Street Station':'Jones Street Station';
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.video .player').forEach(player);
+window.addEventListener('hashchange',route);
+route();
+const hd=document.querySelector('header');
+window.addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>4),{passive:true});
+}
+</script>
+</body>
+</html>
